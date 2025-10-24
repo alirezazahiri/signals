@@ -2,7 +2,6 @@ import type { ISignal } from "@/interfaces/signal";
 
 class StateManager {
   private signals = new Map<string, ISignal<any>>();
-  private effects = new Map<string, CallbackRunner>();
   private static instance: StateManager;
   private currentEffect: Fn | null = null;
 
@@ -18,10 +17,6 @@ class StateManager {
 
   addSignal<T>(id: string, signal: ISignal<T>) {
     this.signals.set(id, signal);
-  }
-
-  addEffect(id: string, cbr: CallbackRunner) {
-    this.effects.set(id, cbr);
   }
 
   getSignal(id: string) {
