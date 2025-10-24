@@ -1,0 +1,15 @@
+{
+  "name": "signals",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "play": "bun run ./src/playground/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
