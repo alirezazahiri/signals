@@ -2,7 +2,7 @@ import type { ISignal } from "@/interfaces/signal";
 import { stateManager } from "./state-manager";
 import { generateId } from "@/utils";
 
-export class Signal<T> implements ISignal<T> {
+class Signal<T> implements ISignal<T> {
   private _signalValue: T;
   private _effects: Set<Fn> = new Set();
 
